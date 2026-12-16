@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <!-- 1. Canonical Root Homepage -->
+  <url>
+    <loc>https://www.omcoachingclasses.in/</loc>
+    <lastmod>2026-12-16</lastmod>
+  </url>
+
+  <!-- 2. Home Alias -->
+  <url>
+    <loc>https://www.omcoachingclasses.in/home</loc>
+    <lastmod>2026-12-16</lastmod>
+  </url>
+
+  <!-- 3. Official Admissions & Study Portal -->
+  <url>
+    <loc>https://www.omcoachingclasses.in/portal</loc>
+    <lastmod>2026-12-16</lastmod>
+  </url>
+
+  <!-- 4. Welcome Overview -->
+  <url>
+    <loc>https://www.omcoachingclasses.in/welcome</loc>
+    <lastmod>2026-12-16</lastmod>
+  </url>
+
+  <!-- 5. About Us & IITian Faculty -->
+  <url>
+    <loc>https://www.omcoachingclasses.in/about-us</loc>
+    <lastmod>2026-12-16</lastmod>
+  </url>
+
+  <!-- 6. Courses Main Directory -->
+  <url>
+    <loc>https://www.omcoachingclasses.in/courses</loc>
+    <lastmod>2026-12-16</lastmod>
+  </url>
+
+  <!-- 7. Course: JEE (Main + Advanced) -->
+  <url>
+    <loc>https://www.omcoachingclasses.in/courses/jee</loc>
+    <lastmod>2026-12-16</lastmod>
+  </url>
+
+  <!-- 8. Course: NEET (UG) -->
+  <url>
+    <loc>https://www.omcoachingclasses.in/courses/neet</loc>
+    <lastmod>2026-12-16</lastmod>
+  </url>
+
+  <!-- 9. Course: MHT-CET -->
+  <url>
+    <loc>https://www.omcoachingclasses.in/courses/mht-cet</loc>
+    <lastmod>2026-12-16</lastmod>
+  </url>
+
+  <!-- 10. Course: CBSE + State Board (Classes IX - XII) -->
+  <url>
+    <loc>https://www.omcoachingclasses.in/courses/cbse-state-ix-xii</loc>
+    <lastmod>2026-12-16</lastmod>
+  </url>
+
+  <!-- 11. Student Zone Main Page -->
+  <url>
+    <loc>https://www.omcoachingclasses.in/student-zone</loc>
+    <lastmod>2026-12-16</lastmod>
+  </url>
+
+  <!-- 12. Student Zone: Textbook Chapters -->
+  <url>
+    <loc>https://www.omcoachingclasses.in/student-zone/textbook-chapters</loc>
+    <lastmod>2026-12-16</lastmod>
+  </url>
+
+  <!-- 13. Student Zone: Study Hub -->
+  <url>
+    <loc>https://www.omcoachingclasses.in/student-zone/study-hub</loc>
+    <lastmod>2026-12-16</lastmod>
+  </url>
+
+  <!-- 14. Student Zone: Sample Questions & Marking Rubrics -->
+  <url>
+    <loc>https://www.omcoachingclasses.in/student-zone/sample-questions</loc>
+    <lastmod>2026-12-16</lastmod>
+  </url>
+
+  <!-- 15. Student Zone: JEE & MHT-CET 2029 Interactive Suite -->
+  <url>
+    <loc>https://www.omcoachingclasses.in/student-zone/jee-mht-cet-2029</loc>
+    <lastmod>2026-12-16</lastmod>
+  </url>
+
+  <!-- 16. Admission & Fee Plans -->
+  <url>
+    <loc>https://www.omcoachingclasses.in/admission</loc>
+    <lastmod>2026-12-16</lastmod>
+  </url>
+
+  <!-- 17. Contact Us -->
+  <url>
+    <loc>https://www.omcoachingclasses.in/contact-us</loc>
+    <lastmod>2026-12-16</lastmod>
+  </url>
+
+  <!-- 18. Official App & Website Privacy Policy -->
+  <url>
+    <loc>https://www.omcoachingclasses.in/privacy-policy</loc>
+    <lastmod>2026-12-16</lastmod>
+  </url>
+</urlset>
